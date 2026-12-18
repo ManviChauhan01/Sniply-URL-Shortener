@@ -110,7 +110,7 @@ DB lookup → has password?
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/didulabhanuka/snip.ly---URL-Shortener-with-Analytics
+git clone https://github.com/ManviChauhan01/snip.ly---URL-Shortener-with-Analytics
 cd snip.ly---URL-Shortener-with-Analytics
 
 # 2. Set up the server
